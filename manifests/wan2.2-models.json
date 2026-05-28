@@ -1,0 +1,66 @@
+[
+  {
+    "name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+    "dest": "models/text_encoders"
+  },
+  {
+    "name": "wan_2.1_vae.safetensors",
+    "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors",
+    "dest": "models/vae"
+  },
+  {
+    "name": "clip_vision_h.safetensors",
+    "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/clip_vision/clip_vision_h.safetensors",
+    "dest": "models/clip_vision"
+  },
+  {
+    "name": "RealESRGAN_x2plus.pth",
+    "url": "https://huggingface.co/ai-forever/Real-ESRGAN/resolve/main/RealESRGAN_x2plus.pth",
+    "dest": "models/upscale_models"
+  },
+  {
+    "name": "SVI_v2_PRO_Wan2.2-I2V-A14B_HIGH_lora_rank_128_fp16.safetensors",
+    "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/LoRAs/Stable-Video-Infinity/v2.0/SVI_v2_PRO_Wan2.2-I2V-A14B_HIGH_lora_rank_128_fp16.safetensors",
+    "dest": "models/loras/HIGH"
+  },
+  {
+    "name": "SVI_v2_PRO_Wan2.2-I2V-A14B_LOW_lora_rank_128_fp16.safetensors",
+    "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/LoRAs/Stable-Video-Infinity/v2.0/SVI_v2_PRO_Wan2.2-I2V-A14B_LOW_lora_rank_128_fp16.safetensors",
+    "dest": "models/loras/LOW"
+  },
+  {
+    "name": "Wan2.2-I2V-A14B-HighNoise-Q8_0.gguf",
+    "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q8_0.gguf",
+    "dest": "models/diffusion_models",
+    "alternatives": [
+      {"name": "Wan2.2-I2V-A14B-HighNoise-Q6_K.gguf",   "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q6_K.gguf",   "size_gb": 12.0},
+      {"name": "Wan2.2-I2V-A14B-HighNoise-Q5_K_M.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q5_K_M.gguf", "size_gb": 10.8},
+      {"name": "Wan2.2-I2V-A14B-HighNoise-Q5_K_S.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q5_K_S.gguf", "size_gb": 10.1},
+      {"name": "Wan2.2-I2V-A14B-HighNoise-Q5_0.gguf",   "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q5_0.gguf",   "size_gb": 10.3},
+      {"name": "Wan2.2-I2V-A14B-HighNoise-Q4_K_M.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q4_K_M.gguf", "size_gb": 9.65},
+      {"name": "Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q4_K_S.gguf", "size_gb": 8.75},
+      {"name": "Wan2.2-I2V-A14B-HighNoise-Q3_K_M.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q3_K_M.gguf", "size_gb": 7.18},
+      {"name": "Wan2.2-I2V-A14B-HighNoise-Q3_K_S.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q3_K_S.gguf", "size_gb": 6.52},
+      {"name": "Wan2.2-I2V-A14B-HighNoise-Q2_K.gguf",   "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/HighNoise/Wan2.2-I2V-A14B-HighNoise-Q2_K.gguf",   "size_gb": 5.3}
+    ]
+  },
+  {
+    "name": "Wan2.2-I2V-A14B-LowNoise-Q8_0.gguf",
+    "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q8_0.gguf",
+    "dest": "models/diffusion_models",
+    "alternatives": [
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q6_K.gguf",   "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q6_K.gguf",   "size_gb": 12.0},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q5_K_M.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q5_K_M.gguf", "size_gb": 10.8},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q5_K_S.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q5_K_S.gguf", "size_gb": 10.1},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q5_0.gguf",   "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q5_0.gguf",   "size_gb": 10.3},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q4_K_M.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_K_M.gguf", "size_gb": 9.65},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_K_S.gguf", "size_gb": 8.75},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q4_1.gguf",   "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_1.gguf",   "size_gb": 9.26},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q4_0.gguf",   "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q4_0.gguf",   "size_gb": 8.56},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q3_K_M.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q3_K_M.gguf", "size_gb": 7.18},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q3_K_S.gguf", "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q3_K_S.gguf", "size_gb": 6.52},
+      {"name": "Wan2.2-I2V-A14B-LowNoise-Q2_K.gguf",   "url": "https://huggingface.co/QuantStack/Wan2.2-I2V-A14B-GGUF/resolve/main/LowNoise/Wan2.2-I2V-A14B-LowNoise-Q2_K.gguf",   "size_gb": 5.3}
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+[project]
+name = "comfy-download"
+version = "0.1.0"
+description = "Download ComfyUI model files from a JSON manifest"
+requires-python = ">=3.8"
+dependencies = ["tqdm>=4.0"]
+
+[project.scripts]
+comfy-download = "download:main"
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.backends.legacy:build"
